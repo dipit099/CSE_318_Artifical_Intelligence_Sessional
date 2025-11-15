@@ -1,0 +1,17 @@
+Hamming dist
+Total nodes explored: 14441
+Total nodes expanded: 22596
+
+
+Manhattan 
+Total nodes explored: 1587
+Total nodes expanded: 2545
+
+Euclian
+Total nodes explored: 3533
+Total nodes expanded: 5566
+
+
+Linear conflict
+Total nodes explored: 1587
+Total nodes expanded: 2545

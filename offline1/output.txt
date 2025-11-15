@@ -1,0 +1,26 @@
+Press 1 for Hamming Distance
+Press 2 for Manhattan Distance
+Press 3 for Euclian Distance 
+Press 4 for Linear Conflict 
+Input Heuristic value 4
+
+
+Minimum number of moves = 3
+1 2 3 
+0 4 6 
+7 5 8 
+
+1 2 3 
+4 0 6 
+7 5 8 
+
+1 2 3 
+4 5 6 
+7 0 8 
+
+1 2 3 
+4 5 6 
+7 8 0 
+
+Total nodes explored: 3
+Total nodes expanded: 9
